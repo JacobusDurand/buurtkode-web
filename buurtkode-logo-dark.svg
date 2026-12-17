@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 564 236" width="564" height="236">
+  <title>BuurtKode</title>
+  <!-- For dark backgrounds. White reads across the top line: B + UURT. Red reads down the bottom line: K + ODE.
+       All shapes are drawn lines, so the logo needs no font. Cap height is 96, line weight 12. -->
+  <g fill="none" stroke-width="12">
+    <!-- B: white stem and two bowls -->
+    <g stroke="#FFFFFF">
+      <path d="M22 0 V220"/>
+      <path d="M22 6 A52 52 0 0 1 22 110 A52 52 0 0 1 22 214"/>
+    </g>
+    <!-- K: red stem, arms drawn as an opening { brace -->
+    <g stroke="#D11F2A">
+      <path d="M6 0 V220"/>
+      <path stroke-linecap="round" d="M126 6 C108 6 100 14 100 30 V50 C100 96 66 110 6 110 C66 110 100 124 100 170 V190 C100 206 108 214 126 214"/>
+    </g>
+    <!-- UURT: two U's as neighbouring houses, then R and T -->
+    <g stroke="#FFFFFF">
+      <path stroke-linejoin="round" stroke-linecap="round" d="M152 26 L188 6 L224 26 M244 26 L280 6 L316 26"/>
+      <path d="M162 36 V64 A26 26 0 0 0 214 64 V36 M254 36 V64 A26 26 0 0 0 306 64 V36"/>
+      <path d="M338 0 V96 M338 6 H368 A23 23 0 0 1 368 52 H338"/>
+      <path d="M414 6 H478 M446 0 V96"/>
+    </g>
+    <!-- ODE -->
+    <g stroke="#D11F2A">
+      <circle cx="198" cy="172" r="42"/>
+      <path d="M272 124 V220 M272 130 H296 A42 42 0 0 1 296 214 H272"/>
+      <path d="M370 124 V220 M370 130 H426 M370 172 H420 M370 214 H428"/>
+    </g>
+    <!-- Closing } brace, lighter than the K's -->
+    <path stroke="#D11F2A" stroke-width="7" stroke-linecap="round" transform="translate(502 0)" d="M0 6 C14 6 20 12 20 26 V60 C20 92 28 106 44 110 C28 114 20 128 20 160 V194 C20 208 14 214 0 214"/>
+  </g>
+  <!-- R leg: filled so it sits flat on the baseline -->
+  <polygon fill="#FFFFFF" points="356,52 372,52 408,96 392,96"/>
+</svg>

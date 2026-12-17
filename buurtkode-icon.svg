@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-84 -40 300 300" width="300" height="300">
+  <title>BuurtKode</title>
+  <!-- The shared B/K letter on its own. Square, with enough room that a round crop
+       (Telegram or WhatsApp avatar) doesn't cut it. -->
+  <g fill="none" stroke-width="12">
+    <g stroke="#4A4A4A">
+      <path d="M22 0 V220"/>
+      <path d="M22 6 A52 52 0 0 1 22 110 A52 52 0 0 1 22 214"/>
+    </g>
+    <g stroke="#D11F2A">
+      <path d="M6 0 V220"/>
+      <path stroke-linecap="round" d="M126 6 C108 6 100 14 100 30 V50 C100 96 66 110 6 110 C66 110 100 124 100 170 V190 C100 206 108 214 126 214"/>
+    </g>
+  </g>
+</svg>
