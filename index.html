@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuurtKode · Jacobus Durand, freelance developer</title>
+    <meta name="description" content="Jacobus Durand, trading as BuurtKode: freelance developer in Pretoria. Telegram bots and Mini Apps, web dashboards, APIs, and the servers they run on.">
+    <meta name="theme-color" content="#0e1116">
+    <meta property="og:title" content="BuurtKode · Jacobus Durand, freelance developer">
+    <meta property="og:description" content="Bots, dashboards and back ends that people actually use. Pretoria, South Africa.">
+    <meta property="og:url" content="https://buurtkode.co.za/">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas class="street-map" id="street-map" aria-hidden="true"></canvas>
+    <div class="glow glow-1" aria-hidden="true"></div>
+    <div class="glow glow-2" aria-hidden="true"></div>
+
+    <nav id="navbar">
+        <div class="container nav-inner">
+            <a href="#top" class="brand" aria-label="BuurtKode home">
+                <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+                    <path d="M6 19 L20 7 L34 19" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M15 22 L10 27 L15 32 M25 22 L30 27 L25 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="20" cy="27" r="2.4" class="brand-dot"/>
+                </svg>
+                <span class="brand-name">Buurt<span>Kode</span></span>
+            </a>
+            <div class="nav-right">
+                <div class="availability">
+                    <span class="pulse-dot"></span>
+                    <span>Taking on work for 2027</span>
+                </div>
+                <a href="mailto:jacquesc.durand@zohomail.com" class="btn btn-small">Get in touch</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="top">
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow"><span class="mono">Jacobus Durand</span> · freelance developer · Pretoria</p>
+                    <h1>I build the bots, dashboards and back ends <span class="highlight">people actually use</span>.</h1>
+                    <p class="hero-text">Telegram bots and Mini Apps, web dashboards, APIs and the servers they run on. From the first sketch to production, including the hardware in between.</p>
+                    <div class="cta-group">
+                        <a href="mailto:jacquesc.durand@zohomail.com" class="btn btn-primary">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                            Start a conversation
+                        </a>
+                        <a href="#work" class="btn btn-ghost">See recent work</a>
+                    </div>
+                </div>
+
+                <div class="chat-wrap">
+                    <div class="chat" role="img" aria-label="A demo chat with a bot: someone asks for a bilingual Telegram bot with reports on a map, and the bot replies that it can be built with FastAPI, PostGIS, a React Mini App and Docker.">
+                        <div class="chat-header" aria-hidden="true">
+                            <div class="chat-avatar">
+                                <svg viewBox="0 0 40 40"><path d="M6 19 L20 7 L34 19" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 22 L10 27 L15 32 M25 22 L30 27 L25 32" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </div>
+                            <div>
+                                <div class="chat-title">BuurtKode bot</div>
+                                <div class="chat-status" id="chat-status">online</div>
+                            </div>
+                        </div>
+                        <div class="chat-body" id="chat-body" aria-hidden="true"></div>
+                    </div>
+                    <div class="chat-shadow" aria-hidden="true"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats reveal" aria-label="In numbers">
+            <div class="container stats-grid">
+                <div class="stat">
+                    <div class="stat-number"><span data-count="9">9</span>+</div>
+                    <div class="stat-label">years of technical and field work before I wrote code</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number"><span data-count="20">20</span></div>
+                    <div class="stat-label">online courses on a training platform I run</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number"><span data-count="2">2</span></div>
+                    <div class="stat-label">languages, English and Afrikaans, in the apps and in meetings</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number"><span data-count="1">1</span></div>
+                    <div class="stat-label">person to talk to. You deal with me, start to finish</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services reveal" id="services">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-label mono">// what I build</p>
+                    <h2>Useful software, close to the people who use it</h2>
+                </div>
+                <div class="services-grid">
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+                        <h3>Bots &amp; Mini Apps</h3>
+                        <p>Telegram bots with Mini Apps for reports, rosters, alerts and sign-ups. Bilingual from day one.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 14l3-3 3 2 4-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+                        <h3>Web apps &amp; dashboards</h3>
+                        <p>React and TypeScript front ends on FastAPI or Node back ends, with maps, charts and proper sign-in.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.3 10.8l7.4-3.6M8.3 13.2l7.4 3.6" stroke="currentColor" stroke-width="1.8"/></svg></div>
+                        <h3>APIs &amp; integrations</h3>
+                        <p>Connecting help desks, single sign-on, AI assistants and the tools a team already pays for.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="4" y="14" width="16" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 7h.01M8 17h.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+                        <h3>Servers &amp; hosting</h3>
+                        <p>Linux servers set up, hardened, backed up and moved without drama. Docker, Nginx, Cloud Run.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h11l3-3h4v6h-4l-3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9v6M5 15h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="17" cy="17" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div>
+                        <h3>Hardware meets software</h3>
+                        <p>Cameras, number-plate recognition, CAN bus machines and network gear. I designed solar and CCTV systems before I wrote code.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+                        <h3>Training platforms</h3>
+                        <p>Moodle sites with your own theme, certificates and course material, kept running and up to date.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="work reveal" id="work">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-label mono">// recent work</p>
+                    <h2>Things I've built and keep running</h2>
+                    <p class="section-note">Client names are left out on purpose. Ask me about any of these and I'll tell you more.</p>
+                </div>
+                <div class="work-list">
+                    <article class="work-item">
+                        <div class="work-meta"><span class="tag mono">&lt;bot/&gt;</span><span class="client">a community safety organisation</span></div>
+                        <h3>Neighbourhood watch platform</h3>
+                        <p>A Telegram bot with bilingual Mini Apps for patrols and incident reports on a map, so the people on the ground and the people coordinating see the same picture.</p>
+                        <ul class="stack mono"><li>FastAPI</li><li>PostGIS</li><li>React + TS</li><li>Docker</li></ul>
+                    </article>
+                    <article class="work-item">
+                        <div class="work-meta"><span class="tag mono">&lt;cameras/&gt;</span><span class="client">volunteer work</span></div>
+                        <h3>Number-plate camera alerts</h3>
+                        <p>Licence plate recognition cameras whose events reach a Telegram bot, so a neighbourhood watch hears about a flagged vehicle while it still matters.</p>
+                        <ul class="stack mono"><li>LPR cameras</li><li>Python</li><li>Telegram</li></ul>
+                    </article>
+                    <article class="work-item">
+                        <div class="work-meta"><span class="tag mono">&lt;access/&gt;</span><span class="client">an agritech company</span></div>
+                        <h3>Secure remote access to field machines</h3>
+                        <p>A tool for reaching machines in the field through a broker in the cloud. Every change needs a fresh Google sign-in and lands in an audit log that can undo it. In production.</p>
+                        <ul class="stack mono"><li>Tailscale</li><li>Cloud Run</li><li>Google sign-in</li></ul>
+                    </article>
+                    <article class="work-item">
+                        <div class="work-meta"><span class="tag mono">&lt;machines/&gt;</span><span class="client">an agritech company</span></div>
+                        <h3>Machine set-up tools and data charts</h3>
+                        <p>Tools that find and configure parts on a machine's CAN bus through a WebSocket bridge, and a page that turns machine data files into charts.</p>
+                        <ul class="stack mono"><li>Python</li><li>python-can</li><li>React</li><li>Plotly</li></ul>
+                    </article>
+                    <article class="work-item">
+                        <div class="work-meta"><span class="tag mono">&lt;helpdesk/&gt;</span><span class="client">an agritech company</span></div>
+                        <h3>Internal help desk with an AI assistant</h3>
+                        <p>A support platform with an AI assistant and single sign-on, user management, and a shared cache that stopped the help desk's API limits from taking it down.</p>
+                        <ul class="stack mono"><li>FastAPI</li><li>React</li><li>Gemini</li><li>Cloud Run</li></ul>
+                    </article>
+                    <article class="work-item">
+                        <div class="work-meta"><span class="tag mono">&lt;learning/&gt;</span><span class="client">a community organisation</span></div>
+                        <h3>Online training platform</h3>
+                        <p>A Moodle site with about twenty courses, its own theme and certificates, on a Linux server I hardened and later moved to a new host and domain.</p>
+                        <ul class="stack mono"><li>Moodle</li><li>PHP</li><li>Linux</li><li>Nginx</li></ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="process reveal" id="process">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-label mono">// how I work</p>
+                    <h2>Small steps, early results, no surprises</h2>
+                </div>
+                <ol class="steps">
+                    <li>
+                        <span class="step-num mono">01</span>
+                        <h3>Talk it through</h3>
+                        <p>A call, or coffee if you're in Pretoria. You tell me the problem; I ask the awkward questions.</p>
+                    </li>
+                    <li>
+                        <span class="step-num mono">02</span>
+                        <h3>A first version, fast</h3>
+                        <p>Something you can click within days, so we find out early what really matters.</p>
+                    </li>
+                    <li>
+                        <span class="step-num mono">03</span>
+                        <h3>Build it properly</h3>
+                        <p>Sign-in, backups, logs and tests: the boring parts that keep it running when I'm not looking.</p>
+                    </li>
+                    <li>
+                        <span class="step-num mono">04</span>
+                        <h3>Hand it over</h3>
+                        <p>The code in your repository, notes you can read, and me still a message away.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="about reveal" id="about">
+            <div class="container about-grid">
+                <div>
+                    <p class="section-label mono">// about</p>
+                    <h2>From rooftops and camera poles to code</h2>
+                </div>
+                <div class="about-text">
+                    <p>I'm Jacobus Durand. Before software I spent about nine years in technical sales, solar design and installation, and CCTV. That taught me to work on site, listen to the people who use a system every day, and make things work outside a demo.</p>
+                    <p>Now I build <strong>back ends, bots and dashboards</strong>, and look after the servers they run on. I hold a Diploma in IT (Software Development) and work in English and Afrikaans.</p>
+                    <p class="about-trading mono">Jacobus Durand t/a BuurtKode · Pretoria, South Africa</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact reveal" id="contact">
+            <div class="container contact-card">
+                <h2>Got something that should be easier?</h2>
+                <p>Tell me what you have in mind. I usually reply within a day.</p>
+                <a href="mailto:jacquesc.durand@zohomail.com" class="contact-email">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                    <span>jacquesc.durand<wbr>@zohomail.com</span>
+                </a>
+                <p class="contact-small mono">Pretoria · remote work welcome · English &amp; Afrikaans</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <p>© <span id="year">2026</span> Jacobus Durand t/a BuurtKode. South Africa.</p>
+            <p class="mono"><a href="https://buurtkode.co.za">buurtkode.co.za</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
