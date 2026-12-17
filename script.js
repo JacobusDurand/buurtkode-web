@@ -167,7 +167,7 @@ function buildMap() {
     o.setTransform(dpr, 0, 0, dpr, 0, 0);
     o.lineCap = 'round';
     streets.forEach((s, i) => {
-        o.strokeStyle = i % 4 === 0 ? 'rgba(154, 166, 181, 0.075)' : 'rgba(154, 166, 181, 0.04)';
+        o.strokeStyle = i % 4 === 0 ? 'rgba(164, 168, 174, 0.075)' : 'rgba(164, 168, 174, 0.04)';
         o.lineWidth = i % 4 === 0 ? 3 : 1.2;
         o.beginPath();
         o.moveTo(s[0][0], s[0][1]);
@@ -196,12 +196,12 @@ function drawMap(now) {
         const pulse = reduceMotion ? 0.5 : (Math.sin(now / 900 + p.phase) + 1) / 2;
         ctx.beginPath();
         ctx.arc(p.x, p.y, 4 + pulse * 10, 0, Math.PI * 2);
-        ctx.strokeStyle = `rgba(245, 165, 36, ${0.22 - pulse * 0.16})`;
+        ctx.strokeStyle = `rgba(209, 31, 42, ${0.3 - pulse * 0.22})`;
         ctx.lineWidth = 1.5;
         ctx.stroke();
         ctx.beginPath();
         ctx.arc(p.x, p.y, 3, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(245, 165, 36, 0.4)';
+        ctx.fillStyle = 'rgba(209, 31, 42, 0.5)';
         ctx.fill();
     });
 
@@ -216,13 +216,13 @@ function drawMap(now) {
         const x = x1 + (x2 - x1) * p.t;
         const y = y1 + (y2 - y1) * p.t;
         const grad = ctx.createRadialGradient(x, y, 0, x, y, 14);
-        grad.addColorStop(0, 'rgba(61, 214, 196, 0.35)');
-        grad.addColorStop(1, 'rgba(61, 214, 196, 0)');
+        grad.addColorStop(0, 'rgba(237, 237, 238, 0.22)');
+        grad.addColorStop(1, 'rgba(237, 237, 238, 0)');
         ctx.fillStyle = grad;
         ctx.beginPath();
         ctx.arc(x, y, 14, 0, Math.PI * 2);
         ctx.fill();
-        ctx.fillStyle = 'rgba(61, 214, 196, 0.7)';
+        ctx.fillStyle = 'rgba(237, 237, 238, 0.6)';
         ctx.beginPath();
         ctx.arc(x, y, 2.2, 0, Math.PI * 2);
         ctx.fill();
